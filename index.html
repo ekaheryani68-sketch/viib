@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Website Kelas</title>
+  <style>
+    body {
+      background: #f0f8ff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      margin: 0; padding: 20px;
+    }
+    header {
+      background: #4caf50;
+      color: white;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    section {
+      background: white;
+      margin-top: 20px;
+      padding: 15px 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2196f3;
+      border-bottom: 3px solid #2196f3;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+    ul {
+      margin-left: 20px;
+      line-height: 1.6;
+    }.images {
+      margin-top: 15px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }.images img {
+      max-width: 45%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }.wali-kelas {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      margin-top: 15px;
+      padding: 15px;
+      background: #e3f2fd;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(33, 150, 243, 0.3);
+    }.wali-kelas img {
+      border-radius: 50%;
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border: 3px solid #2196f3;
+    }.wali-info {
+      color: #0d47a1;
+    }.wali-info h3 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: bold;
+    }.wali-info p {
+      margin: 4px 0;
+      font-size: 16px;
+    }.wali-info blockquote {
+      margin-top: 10px;
+      font-style: italic;
+      color: #555;
+      border-left: 4px solid #2196f3;
+      padding-left: 10px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>Selamat Datang di Website Kelas</header>
+
+  <section>
+    <h2>Info Kelas</h2>
+    <p>Ini adalah website untuk informasi kelas dan materi pembelajaran.</p>
+  </section>
+
+  <section>
+    <h2>Wali Kelas</h2>
+    <div class="wali-kelas">
+      <img src="foto_wali_kelas.jpg" alt="Foto Wali Kelas" />
+      <div class="wali-info">
+        <h3>Nina Fauziah</h3>
+        <p>👩‍🏫 Guru Sejarah</p>
+        <p>✉ admin@gmail.com</p>
+        <blockquote>
+          Pendidikan adalah senjata paling ampuh untuk mengubah dunia.
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Jadwal Pelajaran</h2>
+    <ul>
+      <li>Senin: Matematika</li>
+      <li>Selasa: Bahasa Indonesia</li>
+      <li>Rabu: IPA</li>
+      <li>Kamis: IPS</li>
+      <li>Jumat: Bahasa Inggris</li>
+    </ul>
+
+    <h3>Foto Jadwal Piket</h3>
+    <img src="images/jadwal_piket.jpg" alt="Jadwal Piket" />
+
+    <h3>Foto Murid</h3>
+    <div class="images">
+      <img src="images/foto_murid.jpg" alt="Foto Murid" />
+    </div>
+  </section>
+  
+  <footer>&copy; 2025 Website Kelas</footer>
+</body>
+</html>
